@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useMemo, useState } from "react";
+import { Suspense, useEffect, useMemo, useState } from "react";
 import { useSearchParams } from "next/navigation";
 import { PackageSearch } from "lucide-react";
 import { Header } from "@/components/layout/header";
@@ -38,7 +38,7 @@ function isValidBucket(value: string | null): value is OrderBucket {
   return value === "incoming" || value === "active" || value === "completed";
 }
 
-export default function OrdersPage() {
+function OrdersContent() {
   const ORDERS = useOrders();
   const searchParams = useSearchParams();
   const tabParam = searchParams.get("tab");
@@ -129,5 +129,13 @@ export default function OrdersPage() {
         </div>
       </PageContainer>
     </>
+  );
+}
+
+export default function OrdersPage() {
+  return (
+    <Suspense fallback={null}>
+      <OrdersContent />
+    </Suspense>
   );
 }
