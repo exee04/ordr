@@ -136,6 +136,9 @@ export default function HistoryPage() {
                       <p className="mt-0.5 text-[13px] text-muted">
                         {item.description}
                       </p>
+                      <p className="mt-0.5 text-[11.5px] text-muted-foreground">
+                        by {item.actor ?? "Operations Manager"}
+                      </p>
                     </div>
                     <span className="shrink-0 font-data text-[11.5px] text-muted-foreground">
                       {item.timestamp}

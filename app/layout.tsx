@@ -14,7 +14,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "OrderFlow",
+  title: "ORDR",
   description: "Order operations, in one workspace.",
 };
 
@@ -24,7 +24,10 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" className={`${inter.variable} ${geistMono.variable} h-full`}>
+    <html
+      lang="en"
+      className={`${inter.variable} ${geistMono.variable} h-full`}
+    >
       <body className="flex h-full antialiased">
         <Sidebar />
         <div className="flex flex-1 flex-col overflow-hidden">{children}</div>
