@@ -42,6 +42,7 @@ export function Sidebar() {
           alt="OrderFlow"
           width={64}
           height={64}
+          priority
           className="h-14 w-14 shrink-0 drop-shadow-[0_2px_6px_rgba(0,0,0,0.35)]"
         />
       </div>
