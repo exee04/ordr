@@ -28,6 +28,7 @@ export interface ActivityItem {
   description: string;
   timestamp: string; // e.g. "10:42 AM"
   tone: UrgencyTone;
+  actor?: string; // who performed the action, e.g. "Operations Manager"
 }
 // Content shown per stage in the Order Details timeline
 export const STAGE_INFO: Record<
